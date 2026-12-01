@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <meta name="description" content="Maqueta visual del panel de investigación de mercados de Feedback - Research.">
+    <title>Feedback - Research | Panel de investigación</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegación principal">
+        <a class="brand" href="#dashboard" aria-label="research, inicio" data-page="dashboard">
+          <img class="brand-logo" src="assets/research-logo.png" alt="research">
+        </a>
+
+        <div class="workspace-switcher">
+          <span class="workspace-avatar">R</span>
+          <span class="workspace-copy"><strong>Feedback - Research</strong><small>Espacio de trabajo</small></span>
+          <span class="chevron" aria-hidden="true">⌄</span>
+        </div>
+
+        <nav class="navigation">
+          <span class="nav-label">GENERAL</span>
+          <a class="nav-link active" href="#dashboard" data-page="dashboard">
+            <span class="nav-icon" aria-hidden="true">◫</span><span>Resumen</span>
+          </a>
+          <a class="nav-link" href="#studies" data-page="studies">
+            <span class="nav-icon" aria-hidden="true">▤</span><span>Estudios</span><span class="nav-count">8</span>
+          </a>
+          <a class="nav-link" href="#panelists" data-page="panelists">
+            <span class="nav-icon" aria-hidden="true">♧</span><span>Panelistas</span>
+          </a>
+          <a class="nav-link" href="#invitations" data-page="invitations">
+            <span class="nav-icon" aria-hidden="true">➤</span><span>Invitaciones</span>
+          </a>
+          <a class="nav-link" href="#draws" data-page="draws">
+            <span class="nav-icon" aria-hidden="true">✳</span><span>Sorteos e incentivos</span>
+          </a>
+
+          <span class="nav-label nav-label-spaced">VISTAS DE USUARIO</span>
+          <a class="nav-link" href="#member" data-page="member">
+            <span class="nav-icon" aria-hidden="true">♡</span><span>Portal panelista</span><span class="external-mark">↗</span>
+          </a>
+          <a class="nav-link" href="#clients" data-page="clients">
+            <span class="nav-icon" aria-hidden="true">▣</span><span>Portal de clientes</span><span class="external-mark">↗</span>
+          </a>
+
+          <span class="nav-label nav-label-spaced">SISTEMA</span>
+          <a class="nav-link" href="#settings" data-page="settings">
+            <span class="nav-icon" aria-hidden="true">⚙</span><span>Configuración</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <span class="help-icon">?</span>
+            <div><strong>¿Necesitas ayuda?</strong><small>Visita el centro de ayuda</small></div>
+            <span class="external-mark">↗</span>
+          </div>
+          <button class="user-profile" type="button" aria-label="Perfil de Camila">
+            <span class="avatar avatar-purple">CM</span>
+            <span class="user-copy"><strong>Camila Muñoz</strong><small>Administradora</small></span>
+            <span class="chevron">⌄</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <button class="mobile-menu" type="button" aria-label="Abrir navegación">☰</button>
+          <div class="breadcrumbs"><span>Feedback - Research</span><span class="crumb-divider">/</span><strong id="breadcrumb-current">Resumen</strong></div>
+          <div class="topbar-actions">
+            <label class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <input id="global-search" type="search" placeholder="Buscar..." aria-label="Buscar en la vista actual">
+              <kbd>⌘ K</kbd>
+            </label>
+            <button class="icon-button notification-button" type="button" aria-label="Notificaciones">
+              <span aria-hidden="true">♧</span><i></i>
+            </button>
+            <span class="topbar-divider"></span>
+            <button class="topbar-user" type="button" aria-label="Cuenta de Camila Muñoz">
+              <span class="avatar avatar-purple">CM</span><span>Camila Muñoz</span><span class="chevron">⌄</span>
+            </button>
+          </div>
+        </header>
+
+        <section class="page-content">
+          <div class="demo-banner">
+            <span class="demo-dot"></span>
+            <span><strong>Vista de demostración</strong> · Datos y métricas ilustrativos; esta maqueta no almacena información.</span>
+            <button type="button" class="banner-close" aria-label="Cerrar aviso">×</button>
+          </div>
+          <div id="page-root"></div>
+          <footer class="page-footer">
+            <span><img class="footer-logo" src="assets/research-logo.png" alt="research"><span class="footer-muted">· Maqueta conceptual</span></span>
+            <span>Chile <span class="footer-dot">·</span> Español</span>
+          </footer>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal-backdrop" id="study-modal" hidden>
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-heading">
+          <div><span class="eyebrow">NUEVO PROYECTO</span><h2 id="modal-title">Crear estudio</h2></div>
+          <button class="modal-close" type="button" aria-label="Cerrar">×</button>
+        </div>
+        <p class="modal-description">Configura la ficha inicial. Las cuotas, el enlace externo y las tandas se definen en los siguientes pasos.</p>
+        <form id="study-form">
+          <label class="field-label">Nombre del estudio<input name="name" required placeholder="Ej. Hábitos de consumo 2026"></label>
+          <div class="form-row">
+            <label class="field-label">Cliente<input name="client" required placeholder="Nombre del cliente"></label>
+            <label class="field-label">Plataforma externa
+              <select name="platform"><option>Tesi-Gandia</option><option>Qualtrics</option><option>SurveyMonkey</option><option>Otra plataforma</option></select>
+            </label>
+          </div>
+          <label class="field-label">Objetivo del estudio<textarea name="objective" rows="3" placeholder="Describe brevemente el propósito"></textarea></label>
+          <div class="modal-actions"><button class="button button-quiet modal-cancel" type="button">Cancelar</button><button class="button button-primary" type="submit">Crear borrador <span>→</span></button></div>
+        </form>
+      </section>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
