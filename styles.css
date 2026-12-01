@@ -122,9 +122,9 @@ h1, h2, h3, p { margin-top: 0; }
 .chart-summary strong { color: #2c3044; font-size: 21px; letter-spacing: -.5px; }
 .chart-summary span { color: var(--green); font-size: 9px; font-weight: 600; }
 .chart-summary small { color: #a0a4b2; font-size: 9px; }
-.chart { height: 128px; display: flex; align-items: flex-end; gap: 13px; margin: 14px 17px 0; padding: 0 4px 20px; border-bottom: 1px solid #f0f1f5; background: repeating-linear-gradient(to bottom, transparent 0, transparent 30px, #f1f2f6 31px, transparent 32px); }
+.chart { height: 128px; display: flex; align-items: flex-end; gap: 13px; margin: 14px 17px 0; padding: 0 4px 28px; border-bottom: 1px solid #f0f1f5; background: repeating-linear-gradient(to bottom, transparent 0, transparent 30px, #f1f2f6 31px, transparent 32px); }
 .chart-column { height: 100%; flex: 1; display: flex; align-items: flex-end; gap: 3px; position: relative; }
-.chart-column::after { content: attr(data-label); position: absolute; bottom: -17px; left: 50%; color: #a6a9b5; font-size: 8px; transform: translateX(-50%); }
+.chart-column::after { content: attr(data-label); position: absolute; bottom: -25px; left: 50%; color: #a6a9b5; font-size: 8px; transform: translateX(-50%); }
 .chart-bar { flex: 1; min-height: 4px; border-radius: 3px 3px 0 0; background: #dad7fb; }
 .chart-bar.dark { background: #776bd9; }
 .chart-legend { display: flex; justify-content: center; gap: 15px; margin: 25px 0 12px; color: #989cac; font-size: 8px; }
